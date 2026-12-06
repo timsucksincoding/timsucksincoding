@@ -12,7 +12,7 @@
   <tr>
     <td width="35%" align="center">
 
-<img src="PASTE_YOUR_IMAGE_URL_HERE" width="220" alt="Character Avatar" />
+<img src="WhatsApp Image 2026-12-06 at 11.03.54 AM.jpeg" width="220" alt="Character Avatar" />
 
 <br>
 
