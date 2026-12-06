@@ -1,5 +1,56 @@
-# bout-me
 
-![image](https://github.com/user-attachments/assets/90e0e8a6-0609-4ce0-960a-79667c3e5a40)
+```text
 
-Hey! 15-year old tech enthusiast with a huge passion for hardware development, hands on engineering, and building real world applications. I’ve spent a solid amount of time mastering HTML, CSS, JavaScript, and Python Mostly using them to craft clean, smooth apps and websites with easy to understand UIs. Outside of code, I’m big on sports, music, and bringing what I learn into practical, real life projects. Proud member of Hack Club!
+
+              ███████╗██╗███╗   ███╗ ██████╗ ████████╗██╗  ██╗██╗   ██╗    ██████╗ ███████╗███╗   ██╗ ██████╗██╗   ██╗
+             ╚══██╔══╝██║████╗ ████║██╔═══██╗╚══██╔══╝██║  ██║╚██╗ ██╔╝    ██╔══██╗██╔════╝████╗  ██║██╔════╝╚██╗ ██╔╝
+                ██║   ██║██╔████╔██║██║   ██║   ██║   ███████║ ╚████╔╝     ██████╔╝█████╗  ██╔██╗ ██║██║      ╚████╔╝
+                ██║   ██║██║╚██╔╝██║██║   ██║   ██║   ██╔══██║  ╚██╔╝      ██╔══██╗██╔══╝  ██║╚██╗██║██║       ╚██╔╝
+                ██║   ██║██║ ╚═╝ ██║╚██████╔╝   ██║   ██║  ██║   ██║       ██████╔╝███████╗██║ ╚████║╚██████╗   ██║
+                ╚═╝   ╚═╝╚═╝     ╚═╝ ╚═════╝    ╚═╝   ╚═╝  ╚═╝   ╚═╝       ╚═════╝ ╚══════╝╚═╝  ╚═══╝ ╚═════╝   ╚═╝
+```
+
+---
+
+### ⚔️ CHARACTER SELECT
+
+<table>
+  <tr>
+    <td width="35%" align="center">
+
+<img src="PASTE_YOUR_IMAGE_URL_HERE" width="220" alt="Character Avatar" />
+
+<br>
+
+`[ LVL 99 • PYTHON ALCHEMIST ]`
+
+</td>
+<td width="65%" valign="middle">
+
+```text
+╔══════════════════════════════════════════════════════╗
+║  PLAYER: TIMOTHY BENCY              STATUS: ONLINE   ║
+╠══════════════════════════════════════════════════════╣
+║                                                      ║
+║  > CLASS  :: Full-Stack Developer                    ║
+║  > AGE    :: [Your Age] yrs                          ║
+║  > HEIGHT :: [Your Height]                           ║
+║  > GUILD  :: [Your School / Team]                    ║
+║                                                      ║
+║  ──────────────────────────────────────────────────  ║
+║                                                      ║
+║  HP [████████████████░░░░]  85/100  (CAFFEINE)       ║
+║  MP [██████████████████░░]  90/100  (FOCUS)          ║
+║  XP [██████████████░░░░░░]  72%     (NEXT LVL)       ║
+║                                                      ║
+║  ──────────────────────────────────────────────────  ║
+║                                                      ║
+║  [EQUIPPED WEAPONS]                                  ║
+║   • Python   • JavaScript   • Linux   • Git          ║
+║                                                      ║
+╚══════════════════════════════════════════════════════╝
+```
+
+</td>
+  </tr>
+</table>
