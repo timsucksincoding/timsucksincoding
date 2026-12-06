@@ -17,7 +17,7 @@
 + ║  PLAYER: TIMOTHY BENCY               STATUS: ALIVE   ║
 + ╠══════════════════════════════════════════════════════╣
 + ║                                                      ║
-+ ║  > CLASS        :: Tech Hobbyist (HW & SW)           ║
++ ║  > CLASS        :: Tech Hobbyist                     ║
 + ║  > AGE          :: 15 yrs                            ║
 + ║  > HEIGHT       :: 183 cm                            ║
 + ║  > GUILD        :: The Millennium School Dubai       ║
@@ -25,17 +25,17 @@
 + ║                                                      ║
 + ║  ──────────────────────────────────────────────────  ║
 + ║                                                      ║
-+ ║  HW [████████████████   ]    83/100 (HARDWARE)       ║
-+ ║  SW [██████████████     ]    70/100 (SOFTWARE)       ║
-+ ║  AI [██████████████████ ]    95/100 (CLAUDE TWEAKS)  ║
++ ║  HARDWARE   [████████████████   ]    83/100          ║
++ ║  SOFTWARE   [██████████████     ]    70/100          ║
++ ║  AI MAXXING [██████████████████ ]    95/100          ║
 + ║                                                      ║
 + ║  ──────────────────────────────────────────────────  ║
 + ║                                                      ║
-+ ║  [EQUIPPED GEAR]                                     ║
++ ║   EQUIPPED GEAR:                                     ║
 + ║   • Python   • HTML      • CSS      • Java           ║
 + ║   • C++      • Linux     • Scratch  • Hardware       ║
 + ║                                                      ║
-+ ║  [SIDE QUESTS]                                       ║
++ ║   SIDE QUESTS:                                       ║
 + ║   • Photography       • Football                     ║
 + ║   • Exploring Places  • OS Hopping                   ║
 + ║   • Android Modding   • LLM Optimization             ║
