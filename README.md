@@ -7,7 +7,7 @@
 
 <br>
 
-`[ LVL 15 | TECH HOBBYIST ]`
+
 
 </td>
 <td width="65%" valign="middle">
